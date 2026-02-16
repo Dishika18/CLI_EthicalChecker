@@ -1,0 +1,23 @@
+{
+  "name": "cli-ethics-checker",
+  "version": "1.0.0",
+  "description": "A CLI tool that uses GitHub Copilot CLI to analyze code for ethical concerns",
+  "main": "src/index.js",
+  "bin": {
+    "ethics-checker": "./bin/ethics-checker.js"
+  },
+  "scripts": {
+    "start": "node bin/ethics-checker.js"
+  },
+  "keywords": [
+    "ethics",
+    "code-review",
+    "copilot",
+    "cli"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2"
+  }
+}
